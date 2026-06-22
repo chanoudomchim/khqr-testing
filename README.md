@@ -1,6 +1,12 @@
-# 🏦 KHQR Consolidated Testing Portal
+# 🏦 Consolidated KHQR Testing Portal
 
-A simplified, single-script testing portal built for the **KHMERTV.FUN** team to test dynamic KHQR generation and transaction checking with pre-configured parameters.
+A self-contained, single-file utility tool built for the **KHMERTV.FUN** team to dynamically generate KHQR codes and test transaction checking with fixed preset parameters.
+
+---
+
+## 📂 Project Structure
+There is only one primary code file in this setup:
+* **[server.js](file:///home/chimchanoudom/Documents/movies/KHQR-testing/server.js)** — Contains all configuration presets, KHQR logic, Express server, CLI interface, and HTML web interface.
 
 ---
 
@@ -22,17 +28,17 @@ npm install
 
 ---
 
-## 💻 How to Run
+## 💻 How to Use
 
 ### 1. Launch the UI Web Portal
-Run the server to start the interactive test page:
+Start the unified server to run the interactive test page:
 ```bash
 npm start
 ```
 👉 Open your browser at **[http://localhost:3030](http://localhost:3030)**
 
 ### 2. Run CLI Verification
-To quickly check the status of any transaction via MD5 without launching the browser, run:
+To check the status of any transaction via MD5 without launching the browser, run:
 ```bash
 node server.js verify <md5_hash>
 ```
